@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    background-color: rgb(232, 232, 214);
+    color: rgb(92, 70, 41);
+    font-weight: 400;
+}
+
+.cabecalho{
+    background-color: rgb(163, 130, 89);
+    text-align: center;
+    padding: 20px 0 ;
+}
+
+h1{
+    font-size: 50px;
+    font-style: oblique;
+    color: rgb(222, 206, 167);
+    margin-bottom: 25px;
+}
+
+.cabecalho-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+    background-color: rgb(200, 181, 140);
+    padding: 10px 500px 0;
+}
+
+.cabecalho-menu-img{
+    width: 95px;
+    height: auto;
+}
+
+.menu a{
+    padding: 20px;
+    text-decoration: none;
+    color: rgb(92, 70, 41);
+    font-weight: bold;
+}
+
+.menu a:hover{
+    background-color: rgb(127, 171, 173);
+    color: rgb(163, 222, 224);
+    border-radius: 100px;
+}
+
+.menu{
+    margin: auto;
+}
+
+.principal{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 30px 20px;
+}
+
+.principal-secoes{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.subtitulo{
+    color: rgb(55, 118, 126);
+    font-size: 20px;
+}
+
+input[type="radio"], input[type="checkbox"]{
+    accent-color: rgb(131, 199, 198);
+}
+
+input[type="text"], input[type="password"], input[type="date"], input[type="email"]{
+    width: 60%;
+    padding: 8px;
+    border: solid 2px rgb(124, 112, 91);
+    border-radius: 7px;
+    outline: none;
+    background-color: transparent;
+}
+
+input::placeholder{
+    color: rgb(126, 114, 91);
+}
+
+input[type="file"]{
+    padding: 8px;
+    border: solid 2px rgb(174, 134, 95);
+    border-radius: 7px
+}
+
+.menu-s{
+    cursor: pointer;
+    width: 20%;
+    height: 30px;
+    background-color: rgb(112, 101, 90);
+    color: rgb(188, 176, 171);
+    border-radius: 5px;
+    outline: none;
+    border: none;
+}
+
+.figure-img{
+    width: 200px;
+}
+
+.rodape{
+    background-color: rgb(112, 101, 90);
+    text-align: center;
+    color: rgb(188, 176, 171);
+    padding: 15px;
+}
+
+.footer-link{
+    color:  rgb(131, 199, 198) ;
+    text-decoration: none;
+
+}
+
+.footer-link:hover{
+    text-decoration: underline;
+}
+

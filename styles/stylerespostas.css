@@ -1,0 +1,22 @@
+@import url('style.css');
+
+details{
+    background-color: rgb(105, 160, 160);
+    color: rgb(49, 86, 86);
+    padding: 25px;
+    border-radius: 5px;
+}
+
+summary{
+    color: rgb(96, 86, 70);
+    cursor: pointer;
+}
+
+ol{
+    margin-left: 15px;
+    margin-top: 10px;
+}
+
+li{
+    padding: 4px;
+}
